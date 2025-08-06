@@ -4,14 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="678de9bb-ed6b-45b8-a587-c2bc5cb3d6d6" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/MK_term_paper.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/loan_data.csv" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.ipynb" afterDir="false" />
+    <list default="true" id="678de9bb-ed6b-45b8-a587-c2bc5cb3d6d6" name="Changes" comment="Add initial project setup and loan processing notebook&#10;&#10;- Configure PyCharm project files and settings (.idea/).&#10;- Include dataset (`loan_data.csv`) for loan classification analysis.&#10;- Develop `main.ipynb` notebook for cleaning, visualizing, and ML modeling of loan data.">
+      <change beforePath="$PROJECT_DIR$/main.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/main.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -29,7 +23,13 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="PREVIOUS_COMMIT_AUTHORS">
+      <list>
+        <option value="Collins Nyamao" />
+      </list>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="SIGN_OFF_COMMIT" value="true" />
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 7
@@ -80,5 +80,9 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Add initial project setup and loan processing notebook&#10;&#10;- Configure PyCharm project files and settings (.idea/).&#10;- Include dataset (`loan_data.csv`) for loan classification analysis.&#10;- Develop `main.ipynb` notebook for cleaning, visualizing, and ML modeling of loan data." />
+    <option name="LAST_COMMIT_MESSAGE" value="Add initial project setup and loan processing notebook&#10;&#10;- Configure PyCharm project files and settings (.idea/).&#10;- Include dataset (`loan_data.csv`) for loan classification analysis.&#10;- Develop `main.ipynb` notebook for cleaning, visualizing, and ML modeling of loan data." />
   </component>
 </project>
